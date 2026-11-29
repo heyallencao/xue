@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.app/
+iOSApp/build/
+native/bridge-rs/target/
+.zcode/

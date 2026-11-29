@@ -1,0 +1,191 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		C00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueApp/ConversationFloatingWindow.swift; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueApp/TaskProgressActivity.swift; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/TaskProgressAttributes.swift; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueProgress/TaskProgressWidget.swift; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000005 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = xueProgress.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000006 = {isa = PBXGroup; children = (C00000000000000000000001, C00000000000000000000002, C00000000000000000000003, C00000000000000000000004,); name = "Execution display"; sourceTree = "<group>"; };
+		C00000000000000000000010 = {isa = PBXBuildFile; fileRef = C00000000000000000000001; };
+		C00000000000000000000011 = {isa = PBXBuildFile; fileRef = C00000000000000000000002; };
+		C00000000000000000000012 = {isa = PBXBuildFile; fileRef = C00000000000000000000003; };
+		C00000000000000000000013 = {isa = PBXBuildFile; fileRef = C00000000000000000000003; };
+		C00000000000000000000014 = {isa = PBXBuildFile; fileRef = C00000000000000000000004; };
+		C00000000000000000000015 = {isa = PBXBuildFile; fileRef = C00000000000000000000005; settings = {ATTRIBUTES = (RemoveHeadersOnCopy,); }; };
+		C00000000000000000000020 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C00000000000000000000013, C00000000000000000000014,); runOnlyForDeploymentPostprocessing = 0; };
+		C00000000000000000000021 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C00000000000000000000022 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C00000000000000000000030 = {isa = PBXNativeTarget; buildConfigurationList = C00000000000000000000040; buildPhases = (C00000000000000000000020, C00000000000000000000021, C00000000000000000000022,); buildRules = (); dependencies = (); name = XueProgress; productName = XueProgress; productReference = C00000000000000000000005; productType = "com.apple.product-type.app-extension"; };
+		C00000000000000000000031 = {isa = PBXTargetDependency; target = C00000000000000000000030; targetProxy = C00000000000000000000032; };
+		C00000000000000000000032 = {isa = PBXContainerItemProxy; containerPortal = A40000000000000000000002; proxyType = 1; remoteGlobalIDString = C00000000000000000000030; remoteInfo = xueProgress; };
+		C00000000000000000000040 = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000041, C00000000000000000000042,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C00000000000000000000041 = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = XueProgress/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "雪糕进度"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.progress; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		C00000000000000000000042 = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = XueProgress/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "雪糕进度"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.progress; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+		A10000000000000000000001 /* XueApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* XueApp.swift */; };
+		A10000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppModel.swift */; };
+		A10000000000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* ContentView.swift */; };
+		A10000000000000000000004 /* ModelServiceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ModelServiceViews.swift */; };
+		A10000000000000000000005 /* BridgeProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* BridgeProbe.swift */; };
+		A10000000000000000000006 /* BridgeSession.m in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* BridgeSession.m */; };
+		A10000000000000000000007 /* XueCore in Frameworks */ = {isa = PBXBuildFile; productRef = A70000000000000000000002 /* XueCore */; };
+		A10000000000000000000008 /* XueUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* XueUITests.swift */; };
+		A10000000000000000000009 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* XCTest.framework */; };
+		A1000000000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* Assets.xcassets */; };
+		A1000000000000000000000B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* PrivacyInfo.xcprivacy */; };
+		A1000000000000000000000C /* XueAgent in Frameworks */ = {isa = PBXBuildFile; productRef = A70000000000000000000003 /* XueAgent */; };
+		A1000000000000000000000D /* ConversationHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* ConversationHistoryView.swift */; };
+		A1000000000000000000000E /* AgentUITestTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* AgentUITestTransport.swift */; };
+		A1000000000000000000000F /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* ThirdPartyNotices.txt */; };
+		A10000000000000000000010 /* XueMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* XueMascotView.swift */; };
+		A10000000000000000000011 /* ModelServicePresets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* ModelServicePresets.swift */; };
+		A10000000000000000000012 /* MemoryManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* MemoryManagerView.swift */; };
+		B00000000000000000000001 /* LoopbackPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000010 /* LoopbackPacket.swift */; };
+		B00000000000000000000002 /* LoopbackNetworkSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* LoopbackNetworkSettings.swift */; };
+		B00000000000000000000003 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* PacketTunnelProvider.swift */; };
+		B00000000000000000000004 /* XueTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* XueTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy,); }; };
+		B00000000000000000000005 /* LoopbackTunnelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* LoopbackTunnelManager.swift */; };
+		B00000000000000000000006 /* BridgeDeviceSession.m in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* BridgeDeviceSession.m */; };
+		B00000000000000000000007 /* BridgeDeviceDriver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* BridgeDeviceDriver.swift */; };
+		B00000000000000000000008 /* DebugRequestLoggingTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001A /* DebugRequestLoggingTransport.swift */; };
+
+		A20000000000000000000001 /* XueApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ModelServiceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelServiceViews.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* BridgeProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeProbe.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* BridgeSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BridgeSession.m; sourceTree = "<group>"; };
+		A20000000000000000000007 /* BridgeSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BridgeSession.h; sourceTree = "<group>"; };
+		A20000000000000000000008X /* xue-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "xue-Bridging-Header.h"; sourceTree = "<group>"; };
+		A20000000000000000000008 /* XueApp */ = {isa = PBXGroup; children = (A20000000000000000000001, A20000000000000000000002, A20000000000000000000003, A20000000000000000000004, A20000000000000000000005, A20000000000000000000006, A20000000000000000000007, A20000000000000000000008X, A20000000000000000000010, A20000000000000000000011, A20000000000000000000012, A20000000000000000000013, A20000000000000000000014, A20000000000000000000015, A20000000000000000000016, A20000000000000000000017, B00000000000000000000016, B00000000000000000000017, B00000000000000000000018, B00000000000000000000019, B0000000000000000000001A,); path = XueApp; sourceTree = "<group>"; };
+		A20000000000000000000009 /* Products */ = {isa = PBXGroup; children = (A2000000000000000000000A, A2000000000000000000000E, B00000000000000000000015, C00000000000000000000005,); name = Products; sourceTree = "<group>"; };
+		A2000000000000000000000B /* Main Group */ = {isa = PBXGroup; children = (A20000000000000000000008, A2000000000000000000000D, B00000000000000000000020, C00000000000000000000006, A20000000000000000000009,); sourceTree = "<group>"; };
+		A2000000000000000000000A /* xue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = xue.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000C /* XueUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueUITests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* XueUITests */ = {isa = PBXGroup; children = (A2000000000000000000000C,); path = XueUITests; sourceTree = "<group>"; };
+		B00000000000000000000020 /* XueTunnel */ = {isa = PBXGroup; children = (B00000000000000000000010, B00000000000000000000011, B00000000000000000000012, B00000000000000000000013, B00000000000000000000014,); path = XueTunnel; sourceTree = "<group>"; };
+		A2000000000000000000000E /* XueUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XueUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000F /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Developer/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		A20000000000000000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000011 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A20000000000000000000012 /* ConversationHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationHistoryView.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* AgentUITestTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentUITestTransport.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
+		A20000000000000000000015 /* XueMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XueMascotView.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* ModelServicePresets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelServicePresets.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* MemoryManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryManagerView.swift; sourceTree = "<group>"; };
+		B00000000000000000000010 /* LoopbackPacket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopbackPacket.swift; sourceTree = "<group>"; };
+		B00000000000000000000011 /* LoopbackNetworkSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopbackNetworkSettings.swift; sourceTree = "<group>"; };
+		B00000000000000000000012 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B00000000000000000000014 /* XueTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = XueTunnel.entitlements; sourceTree = "<group>"; };
+		B00000000000000000000015 /* XueTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = XueTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000016 /* LoopbackTunnelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopbackTunnelManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* BridgeDeviceSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BridgeDeviceSession.h; sourceTree = "<group>"; };
+		B00000000000000000000018 /* BridgeDeviceSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BridgeDeviceSession.m; sourceTree = "<group>"; };
+		B00000000000000000000019 /* BridgeDeviceDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeDeviceDriver.swift; sourceTree = "<group>"; };
+		B0000000000000000000001A /* DebugRequestLoggingTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugRequestLoggingTransport.swift; sourceTree = "<group>"; };
+		A30000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A1000000000000000000000D, A1000000000000000000000E, A10000000000000000000010, A10000000000000000000011, A10000000000000000000012, B00000000000000000000005, B00000000000000000000006, B00000000000000000000007, B00000000000000000000008, C00000000000000000000010, C00000000000000000000011, C00000000000000000000012,); runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000007, A1000000000000000000000C,); runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000000A, A1000000000000000000000B, A1000000000000000000000F,); runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000004 /* XueUITests Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000008,); runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000005 /* XueUITests Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000009,); runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000006 /* XueUITests Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B00000000000000000000030 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003,); runOnlyForDeploymentPostprocessing = 0; };
+		B00000000000000000000031 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B00000000000000000000032 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B00000000000000000000033 /* Embed Foundation Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (B00000000000000000000004, C00000000000000000000015,); name = "Embed Foundation Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+		A30000000000000000000007 /* Embed XCTest frameworks (bridge probe) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			name = "Embed XCTest frameworks (bridge probe)";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/XCTestCore.framework/XCTestCore",
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/XCTestSupport.framework/XCTestSupport",
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/XCTAutomationSupport.framework/XCTAutomationSupport",
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/Testing.framework/Testing",
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/XCUIAutomation.framework/XCUIAutomation",
+				"$(BUILT_PRODUCTS_DIR)/$(WRAPPER_NAME)/Frameworks/XCTest.framework/XCTest",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nPLAT_FW=\"${PLATFORM_DIR}/Developer/Library/Frameworks\"\nPLAT_PRIV=\"${PLATFORM_DIR}/Developer/Library/PrivateFrameworks\"\nSDK_LIB=\"${PLATFORM_DIR}/Developer/usr/lib\"\nDEST=\"${BUILT_PRODUCTS_DIR}/${WRAPPER_NAME}/Frameworks\"\nmkdir -p \"${DEST}\"\nSIGN_ID=\"${EXPANDED_CODE_SIGN_IDENTITY}\"\nif [ -z \"${SIGN_ID}\" ]; then SIGN_ID=\"-\"; fi\ncp -R \"${PLAT_PRIV}/XCTestCore.framework\" \"${DEST}/\"\ncp -R \"${PLAT_PRIV}/XCTestSupport.framework\" \"${DEST}/\"\ncp -R \"${PLAT_PRIV}/XCTAutomationSupport.framework\" \"${DEST}/\"\ncp -R \"${PLAT_FW}/Testing.framework\" \"${DEST}/\"\ncp -R \"${PLAT_FW}/XCUIAutomation.framework\" \"${DEST}/\"\ncp -R \"${PLAT_FW}/XCTest.framework\" \"${DEST}/\"\nfor FW_NAME in XCTestCore XCTestSupport XCTAutomationSupport Testing XCUIAutomation XCTest; do\n  codesign --force --sign \"${SIGN_ID}\" \"${DEST}/${FW_NAME}.framework\"\ndone\nif [ -f \"${SDK_LIB}/libXCTestSwiftSupport.dylib\" ]; then\n  cp \"${SDK_LIB}/libXCTestSwiftSupport.dylib\" \"${DEST}/\"\n  codesign --force --sign \"${SIGN_ID}\" \"${DEST}/libXCTestSwiftSupport.dylib\"\nfi\nif [ -f \"${SDK_LIB}/lib_TestingInterop.dylib\" ]; then\n  cp \"${SDK_LIB}/lib_TestingInterop.dylib\" \"${DEST}/\"\n  codesign --force --sign \"${SIGN_ID}\" \"${DEST}/lib_TestingInterop.dylib\"\nfi\necho \"Embedded XCTest frameworks into ${WRAPPER_NAME}\"\n";
+		};
+		A40000000000000000000001 /* xue */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000002;
+			buildPhases = (A30000000000000000000001, A30000000000000000000002, A30000000000000000000003, A30000000000000000000007, B00000000000000000000033,);
+			buildRules = ();
+			dependencies = (B00000000000000000000041, C00000000000000000000031,);
+			name = xue;
+			productName = xue;
+			productReference = A2000000000000000000000A;
+			productType = "com.apple.product-type.application";
+			packageProductDependencies = (A70000000000000000000002, A70000000000000000000003,);
+		};
+		A40000000000000000000003 /* XueUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000003;
+			buildPhases = (A30000000000000000000004, A30000000000000000000005, A30000000000000000000006,);
+			buildRules = ();
+			dependencies = (A40000000000000000000004,);
+			name = XueUITests;
+			productName = XueUITests;
+			productReference = A2000000000000000000000E;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A40000000000000000000004 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A40000000000000000000001; targetProxy = A40000000000000000000005; };
+		B00000000000000000000040 /* XueTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00000000000000000000052;
+			buildPhases = (B00000000000000000000030, B00000000000000000000031, B00000000000000000000032,);
+			buildRules = ();
+			dependencies = ();
+			name = XueTunnel;
+			productName = XueTunnel;
+			productReference = B00000000000000000000015;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B00000000000000000000041 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = B00000000000000000000040; targetProxy = B00000000000000000000042; };
+		B00000000000000000000042 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A40000000000000000000002; proxyType = 1; remoteGlobalIDString = B00000000000000000000040; remoteInfo = XueTunnel; };
+		A40000000000000000000005 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A40000000000000000000002; proxyType = 1; remoteGlobalIDString = A40000000000000000000001; remoteInfo = xue; };
+		A40000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {A40000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; A40000000000000000000003 = {CreatedOnToolsVersion = 27.2; TestTargetID = A40000000000000000000001; }; B00000000000000000000040 = {CreatedOnToolsVersion = 27.2; }; }; };
+			buildConfigurationList = A50000000000000000000001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (zh_CN, en, Base,);
+			mainGroup = A2000000000000000000000B;
+			productRefGroup = A20000000000000000000009;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A40000000000000000000001, A40000000000000000000003, B00000000000000000000040, C00000000000000000000030,);
+			packageReferences = (A70000000000000000000001,);
+		};
+		A70000000000000000000001 /* Local Xue package */ = {isa = XCLocalSwiftPackageReference; relativePath = ..; };
+		A70000000000000000000002 /* XueCore */ = {isa = XCSwiftPackageProductDependency; package = A70000000000000000000001; productName = XueCore; };
+		A70000000000000000000003 /* XueAgent */ = {isa = XCSwiftPackageProductDependency; package = A70000000000000000000001; productName = XueAgent; };
+
+		A50000000000000000000001 /* Project configs */ = {isa = XCConfigurationList; buildConfigurations = (A60000000000000000000001, A60000000000000000000002,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A50000000000000000000002 /* Target configs */ = {isa = XCConfigurationList; buildConfigurations = (A60000000000000000000003, A60000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A50000000000000000000003 /* XueUITests configs */ = {isa = XCConfigurationList; buildConfigurations = (A60000000000000000000005, A60000000000000000000006,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B00000000000000000000052 /* XueTunnel configs */ = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000050, B00000000000000000000051,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A60000000000000000000005 /* Debug UI tests */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; ONLY_ACTIVE_ARCH = YES; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = xue; }; name = Debug; };
+		B00000000000000000000050 /* Debug tunnel */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = XueTunnel/XueTunnel.entitlements; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = XueTunnel/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0; ONLY_ACTIVE_ARCH = YES; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.tunnel; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		B00000000000000000000051 /* Release tunnel */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = XueTunnel/XueTunnel.entitlements; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = XueTunnel/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.tunnel; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+		A60000000000000000000006 /* Release UI tests */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = xue; }; name = Release; };
+		A60000000000000000000001 /* Debug project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A60000000000000000000002 /* Release project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; }; name = Release; };
+		A60000000000000000000003 /* Debug app */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_ENTITLEMENTS = XueApp/xue.entitlements; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = ""; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = XueApp/Info.plist; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; INFOPLIST_KEY_CFBundleDisplayName = "雪糕"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIUserInterfaceStyle = Automatic; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks"); ONLY_ACTIVE_ARCH = YES; PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OBJC_BRIDGING_HEADER = XueApp/xue-Bridging-Header.h; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		A60000000000000000000004 /* Release app */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_ENTITLEMENTS = XueApp/xue.entitlements; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = ""; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 37HP972H37; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = XueApp/Info.plist; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; INFOPLIST_KEY_CFBundleDisplayName = "雪糕"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIUserInterfaceStyle = Automatic; IPHONEOS_DEPLOYMENT_TARGET = 18.0; LD_RUNPATH_SEARCH_PATHS = ("@executable_path/Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = app.xue.mobile; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_OBJC_BRIDGING_HEADER = XueApp/xue-Bridging-Header.h; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+	};
+	rootObject = A40000000000000000000002 /* Project object */;
+}

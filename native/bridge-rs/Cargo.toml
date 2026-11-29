@@ -1,0 +1,17 @@
+[package]
+name = "xue-bridge"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Xue USB developer-service tooling for macOS"
+
+[lib]
+crate-type = ["staticlib", "lib"]
+
+[dependencies]
+idevice = { git = "https://github.com/jkcoxson/idevice", rev = "89702099f4d7552f704f93b4526756abda319ceb", default-features = false, features = ["aws-lc", "tcp", "core_device_proxy", "rsd", "tunnel_tcp_stack", "cryptexd", "xctest", "device_info", "tss", "usbmuxd", "pair"] }
+tokio = { version = "1.43", features = ["rt-multi-thread", "net", "time", "macros", "io-util"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
